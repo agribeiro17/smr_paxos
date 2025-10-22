@@ -1,0 +1,2 @@
+ps aux | grep SMR_Paxos.py
+pkill -f SMR_Paxos.py
